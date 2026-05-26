@@ -145,7 +145,7 @@ download_olcrtc_binary() {
 		-o /dev/null -w '%{url_effective}' | sed 's|.*/tag/||')"
 	[ -n "$latest_tag" ] || die "could not determine latest release tag"
 
-	download_url="${OLCRTC_RELEASE_REPO}/releases/download/${latest_tag}/build/${asset_name}"
+	download_url="${OLCRTC_RELEASE_REPO}/releases/download/${latest_tag}/${asset_name}"
 	tmp="/tmp/${asset_name}"
 
 	log "downloading olcrtc ${latest_tag} (${os_name}/${arch})"
